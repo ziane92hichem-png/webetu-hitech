@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>بوابة الطالب التجريبية | HiTech AI</title>
+<meta name="description" content="نسخة تجريبية مستقلة من HiTech AI تحاكي بوابة طالب جامعي: بطاقة، نقاط وحساب معدل كل تخصصات UFC، جدول توقيت، امتحانات وخدمات — ببيانات وهمية فقط.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- شاشة الدخول التجريبية -->
+<div id="gate" role="dialog" aria-modal="true" aria-labelledby="gateTitle">
+  <div class="gate-card">
+    <div class="logo" aria-hidden="true">HT</div>
+    <p class="brandline">HiTech AI</p>
+    <h1 id="gateTitle">بوابة الطالب <span class="demo-tag">DEMO</span></h1>
+    <p class="gate-sub">نسخة ويب تجريبية تحاكي بوابة طالب جامعي، بكل تخصصات UFC وحساب المعدل.</p>
+    <p class="warn" role="note">⚠️ نسخة تجريبية مستقلة من HiTech AI لعرض الفكرة، ماشي رسمية وماشي تابعة لوزارة التعليم العالي ولا UFC، وكل البيانات وهمية. ما تدخّلش حسابك الحقيقي هنا.</p>
+    <button id="enterDemo" class="btn primary big">ادخل للنسخة التجريبية</button>
+    <p class="fine">بلا اسم مستخدم، بلا كلمة سر، بلا اتصال بأي منصة رسمية.</p>
+  </div>
+</div>
+
+<div id="app" hidden>
+  <aside class="sidebar" aria-label="التنقل الرئيسي">
+    <div class="side-brand"><div class="logo" aria-hidden="true">HT</div>
+      <div><b>بوابة الطالب</b><small>HiTech AI · DEMO</small></div></div>
+    <nav id="sideNav"></nav>
+    <p class="fine side-note">بيانات وهمية للعرض فقط.</p>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div>
+        <h2 id="viewTitle">الرئيسية</h2>
+        <p id="viewSub" class="fine"></p>
+      </div>
+      <div class="top-actions">
+        <span class="demo-tag">DEMO</span>
+        <button id="themeBtn" class="icon-btn" aria-label="تبديل الوضع الفاتح/الداكن" title="الوضع الفاتح/الداكن">◐</button>
+        <button id="installBtn" class="btn small" hidden>📱 ثبّت</button>
+      </div>
+    </header>
+
+    <section id="view-home" class="view"></section>
+    <section id="view-card" class="view" hidden></section>
+    <section id="view-grades" class="view" hidden></section>
+    <section id="view-schedule" class="view" hidden></section>
+    <section id="view-exams" class="view" hidden></section>
+    <section id="view-groups" class="view" hidden></section>
+    <section id="view-services" class="view" hidden></section>
+    <section id="view-settings" class="view" hidden></section>
+
+    <footer class="fine foot">بوابة طالب تجريبية مستقلة من HiTech AI — ماشي رسمية، ماشي تابعة لوزارة التعليم العالي ولا UFC، وكل البيانات وهمية.</footer>
+  </main>
+
+  <nav id="bottomNav" class="bottom-nav" aria-label="التنقل"></nav>
+</div>
+
+<script src="specialties.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
